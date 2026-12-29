@@ -32,7 +32,7 @@ biostatistika/
 ├── 02-Penyakit-Jantung/
 │   ├── Analisis.ipynb
 │   └── README.md
-└── 03-stroke/
+└── 03-Stroke/
     ├── Analisis.ipynb
     └── README.md
 ```
