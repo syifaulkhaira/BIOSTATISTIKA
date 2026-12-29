@@ -52,7 +52,7 @@ Seleksi backward AIC (AIC akhir 237,2) mempertahankan 8 dari 10 kandidat predikt
 | Nyeri dada tipe 3 (dibanding tipe 1) | 1,211 | 0,352 sampai 4,163 | 0,762 |
 | Nyeri dada tipe 4 (dibanding tipe 1) | 8,070 | 2,375 sampai 27,421 | 0,001 |
 | Angina akibat olahraga (ya dibanding tidak) | 2,385 | 1,067 sampai 5,331 | 0,034 |
-| Tekanan darah istirahat (per 1 mm Hg) | 1,023 | 1,003 sampai 1,043 | 0,027 |
+| Tekanan darah saat istirahat (per 1 mm Hg) | 1,023 | 1,003 sampai 1,043 | 0,027 |
 | Kolesterol (per 1 mg/dL) | 1,006 | 0,999 sampai 1,014 | 0,087 |
 | Detak jantung maksimum (per 1 bpm) | 0,975 | 0,957 sampai 0,993 | 0,007 |
 | Oldpeak (per 1 unit) | 1,761 | 1,212 sampai 2,560 | 0,003 |
