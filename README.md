@@ -26,14 +26,14 @@ Disusun oleh **Syifa Ul Khaira**, lulusan Statistika Universitas Syiah Kuala, Ba
 ```
 biostatistika/
 ├── README.md
-├── 01-diabetes/
-│   ├── analisis.ipynb
-│   └── laporan.pdf
-├── 02-penyakit-jantung/
-│   ├── analisis.ipynb
+├── 01-Diabetes/
+│   ├── Analisis.ipynb
+│   └── Laporan.pdf
+├── 02-Penyakit-Jantung/
+│   ├── Analisis.ipynb
 │   └── README.md
 └── 03-stroke/
-    ├── analisis.ipynb
+    ├── Analisis.ipynb
     └── README.md
 ```
 
