@@ -11,7 +11,7 @@ Faktor klinis apa saja (usia, jenis kelamin, tipe nyeri dada, tekanan darah, kol
 - Sumber: [Heart Disease UCI (Cleveland)](https://archive.ics.uci.edu/dataset/45/heart+disease)
 - 303 pasien. Enam pasien dengan data hilang dikeluarkan, sehingga 297 pasien dianalisis.
 - Variabel hasil `target`: 1 = ada penyakit jantung (137 pasien, 46,1%), 0 = tidak ada (160 pasien, 53,9%). Pada data asli, tingkat keparahan 1 sampai 4 digabung menjadi 1.
-- Kandidat prediktor (10 variabel): usia, jenis kelamin (`sex`: 1 = laki-laki), tipe nyeri dada (`cp`: 1 angina tipikal, 2 angina atipikal, 3 nyeri non-angina, 4 tanpa gejala), tekanan darah istirahat (`trestbps`), kolesterol (`chol`), gula darah puasa (`fbs`), detak jantung maksimum (`thalach`), angina akibat olahraga (`exang`), depresi segmen ST (`oldpeak`), dan jumlah pembuluh darah utama berwarna pada fluoroskopi (`ca`, 0 sampai 3).
+- Kandidat prediktor (10 variabel): usia, jenis kelamin (`sex`: 1 = laki-laki), tipe nyeri dada (`cp`: 1 angina tipikal, 2 angina atipikal, 3 nyeri non-angina, 4 tanpa gejala), tekanan darah saat istirahat (`trestbps`), kolesterol (`chol`), fasting blood sugar (`fbs`), detak jantung maksimum (`thalach`), angina akibat olahraga (`exang`), depresi segmen ST (`oldpeak`), dan jumlah pembuluh darah utama berwarna pada fluoroskopi (`ca`, 0 sampai 3).
 - Variabel `restecg`, `slope`, dan `thal` tidak dimasukkan ke analisis.
 
 ## Metode
@@ -30,16 +30,16 @@ Alat: Python, pandas, statsmodels, scipy, scikit-learn, tableone (Google Colab).
 | Variabel | Tanpa penyakit (n = 160) | Penyakit jantung (n = 137) | p |
 | --- | --- | --- | --- |
 | Usia (tahun), rerata (SD) | 52,6 (9,6) | 56,8 (7,9) | < 0,001 |
-| Tekanan darah istirahat (mm Hg) | 129,2 (16,4) | 134,6 (18,9) | 0,009 |
+| Tekanan darah saat istirahat (mm Hg) | 129,2 (16,4) | 134,6 (18,9) | 0,009 |
 | Kolesterol (mg/dL) | 243,5 (53,8) | 251,9 (49,7) | 0,165 |
 | Detak jantung maksimum (bpm) | 158,6 (19,0) | 139,1 (22,7) | < 0,001 |
 | Oldpeak | 0,6 (0,8) | 1,6 (1,3) | < 0,001 |
 | Laki-laki, n (%) | 89 (55,6) | 112 (81,8) | < 0,001 |
 | Nyeri dada tipe 4, n (%) | 39 (24,4) | 103 (75,2) | < 0,001 |
 | Angina akibat olahraga, n (%) | 23 (14,4) | 74 (54,0) | < 0,001 |
-| Gula darah puasa tinggi, n (%) | 23 (14,4) | 20 (14,6) | 1,000 |
+| fasting blood sugar, n (%) | 23 (14,4) | 20 (14,6) | 1,000 |
 
-Pasien dengan penyakit jantung lebih tua, lebih sering laki-laki, memiliki detak jantung maksimum lebih rendah, dan lebih sering mengalami angina akibat olahraga. Kolesterol dan gula darah puasa tidak berbeda bermakna antara kedua kelompok.
+Pasien dengan penyakit jantung lebih tua, lebih sering laki-laki, memiliki detak jantung maksimum lebih rendah, dan lebih sering mengalami angina akibat olahraga. Kolesterol dan fasting blood sugar tidak berbeda secara signifikan antara kedua kelompok.
 
 ### Regresi logistik multivariabel
 
